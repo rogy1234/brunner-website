@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bunner — Druck · Design · Verlag</title>
+  <meta name="description" content="Bunner steht für Handwerkskunst im Druck, visionäres Design und verlegerische Exzellenz — wo Ideen zu unvergesslichen Erscheinungen werden." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ══ NAV ══════════════════════════════════════════════ -->
+<header>
+  <nav class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="/" aria-label="Bunner — Startseite" class="nav-logo">BUNNER<span>.</span></a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+          <!-- Hamburger -->
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6"  x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <!-- X -->
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <ul class="nav-menu">
+            <li><a href="#services">Leistungen</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#process">Prozess</a></li>
+            <li><a href="#about">Über uns</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a href="#portfolio" class="btn btn-outline">Portfolio</a>
+            <a href="#contact"   class="btn btn-primary">Anfrage</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ══ HERO ═════════════════════════════════════════════ -->
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-layout">
+
+        <!-- Content -->
+        <div class="hero-content">
+          <a href="#services" class="hero-badge">
+            <span class="hero-badge-tag">Neu</span>
+            <span class="hero-badge-text">Verlags-Service 2025</span>
+            <span class="hero-badge-sep"></span>
+            <svg class="hero-badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <h1 class="hero-h1">
+            Meisterwerk<br />
+            auf&nbsp;<em>Papier</em><br />
+            und Pixel
+          </h1>
+
+          <p class="hero-p">
+            Bunner steht für Handwerkskunst im Druck, visionäres Design und verlegerische
+            Exzellenz — wo Ideen zu unvergesslichen Erscheinungen werden.
+          </p>
+
+          <div class="hero-form-wrap">
+            <form class="hero-form" onsubmit="return false;">
+              <svg class="hero-form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <input type="email" placeholder="Ihre E-Mail-Adresse" aria-label="E-Mail-Adresse" />
+              <button type="submit" class="btn btn-primary">Projekt starten</button>
+            </form>
+          </div>
+
+          <ul class="hero-features">
+            <li>16+ Jahre Erfahrung</li>
+            <li>Premium Druckqualität</li>
+            <li>100% aus einer Hand</li>
+          </ul>
+        </div>
+
+        <!-- Visual -->
+        <div class="hero-visual">
+          <div class="hero-visual-ring">
+            <div class="ring-outer"></div>
+            <div class="ring-spin"></div>
+            <div class="ring-glow"></div>
+            <span class="hero-big-b" aria-hidden="true">B</span>
+            <div class="hero-card hero-card--bottom">
+              <div class="hero-card-num">840<sup>+</sup></div>
+              <div class="hero-card-label">Projekte realisiert</div>
+            </div>
+            <div class="hero-card hero-card--top">
+              <div class="hero-card-num">16<sup>+</sup></div>
+              <div class="hero-card-label">Jahre Erfahrung</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ STATS BAR ═══════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-num">16<sup>+</sup></div>
+      <div class="stat-label">Jahre Erfahrung</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">840<sup>+</sup></div>
+      <div class="stat-label">Projekte realisiert</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">320<sup>+</sup></div>
+      <div class="stat-label">Zufriedene Kunden</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">12<sup>×</sup></div>
+      <div class="stat-label">Auszeichnungen</div>
+    </div>
+  </div>
+
+  <!-- ══ SERVICES ════════════════════════════════════════ -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="services-header">
+        <div>
+          <p class="section-label">Leistungen</p>
+          <h2 class="section-heading">Drei Disziplinen,<br /><em>eine Vision</em></h2>
+        </div>
+        <p class="services-header-desc">
+          Von der ersten Idee bis zum fertigen Produkt bieten wir alles aus einer Hand — mit dem Anspruch, dass jedes Ergebnis für sich spricht.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- 01 Druck -->
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <h3 class="service-title">Druckproduktion</h3>
+          <p class="service-desc">Präzision bis ins letzte Detail. Von Visitenkarten bis Großformatdruck — wir produzieren mit industrieller Qualität und handwerklicher Sorgfalt.</p>
+          <ul class="service-list">
+            <li>Offsetdruck &amp; Digitaldruck</li>
+            <li>Großformat &amp; Werbetechnik</li>
+            <li>Veredelungen (Lack, Prägung)</li>
+            <li>Buchbinderei &amp; Weiterverarbeitung</li>
+            <li>Musterdrucke &amp; Proof</li>
+          </ul>
+        </div>
+
+        <!-- 02 Design -->
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+          <h3 class="service-title">Grafikdesign</h3>
+          <p class="service-desc">Visuelles Denken, das Marken formt. Wir entwickeln Identitäten, die in Erinnerung bleiben und Botschaften übermitteln, die wirken.</p>
+          <ul class="service-list">
+            <li>Markenidentität &amp; Logo</li>
+            <li>Corporate Design Systeme</li>
+            <li>Verpackungsdesign</li>
+            <li>Editorial &amp; Printlayouts</li>
+            <li>Digitale Assets &amp; Web</li>
+          </ul>
+        </div>
+
+        <!-- 03 Verlag -->
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <h3 class="service-title">Verlagsservice</h3>
+          <p class="service-desc">Von der Idee zum Buch. Wir begleiten Autoren, Unternehmen und Institutionen durch den gesamten Publikationsprozess — professionell und leidenschaftlich.</p>
+          <ul class="service-list">
+            <li>Buchgestaltung &amp; Satz</li>
+            <li>Kataloge &amp; Magazine</li>
+            <li>Lektorat &amp; Korrektorat</li>
+            <li>ISBN &amp; Distribution</li>
+            <li>E-Book Konvertierung</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PORTFOLIO ═══════════════════════════════════════ -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <div class="portfolio-header">
+        <div>
+          <p class="section-label">Portfolio</p>
+          <h2 class="section-heading">Ausgewählte<br /><em>Arbeiten</em></h2>
+        </div>
+        <a href="#contact" class="portfolio-all-link">Alle Projekte anfragen →</a>
+      </div>
+
+      <div class="portfolio-filters" role="group" aria-label="Portfolio-Filter">
+        <button class="filter-btn active" data-filter="Alle">Alle</button>
+        <button class="filter-btn" data-filter="Druck">Druck</button>
+        <button class="filter-btn" data-filter="Design">Design</button>
+        <button class="filter-btn" data-filter="Verlag">Verlag</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="work-item span-7" data-cat="Design">
+          <div class="work-img" style="background:linear-gradient(135deg,#1a1a1a,#2a2010,#1a1208)">
+            <span class="work-letter">B</span>
+          </div>
+          <div class="work-overlay">
+            <span class="work-cat">Brand Identity</span>
+            <h3 class="work-title">Merkur Architekten — Komplettes Corporate Design System</h3>
+          </div>
+        </div>
+        <div class="work-item span-5" data-cat="Verlag">
+          <div class="work-img" style="background:linear-gradient(135deg,#0e1520,#162030)">
+            <span class="work-letter">V</span>
+          </div>
+          <div class="work-overlay">
+            <span class="work-cat">Verlag</span>
+            <h3 class="work-title">Stadtgeschichte München — Bildbandgestaltung</h3>
+          </div>
+        </div>
+        <div class="work-item span-5" data-cat="Druck">
+          <div class="work-img" style="background:linear-gradient(135deg,#1a0e0e,#2a1010)">
+            <span class="work-letter">D</span>
+          </div>
+          <div class="work-overlay">
+            <span class="work-cat">Premium Druck</span>
+            <h3 class="work-title">Rosenfels Weingut — Etiketten &amp; Kartonage</h3>
+          </div>
+        </div>
+        <div class="work-item span-4" data-cat="Design">
+          <div class="work-img" style="background:linear-gradient(135deg,#0e1a0e,#101e10)">
+            <span class="work-letter">L</span>
+          </div>
+          <div class="work-overlay">
+            <span class="work-cat">Logo Design</span>
+            <h3 class="work-title">Grünwald Klinik — Markenidentität</h3>
+          </div>
+        </div>
+        <div class="work-item span-4" data-cat="Druck">
+          <div class="work-img" style="background:linear-gradient(135deg,#1a1020,#150e1a)">
+            <span class="work-letter">G</span>
+          </div>
+          <div class="work-overlay">
+            <span class="work-cat">Großformat</span>
+            <h3 class="work-title">BMW Messe — Messesystem 360°</h3>
+          </div>
+        </div>
+        <div class="work-item span-4" data-cat="Verlag">
+          <div class="work-img" style="background:linear-gradient(135deg,#1a1510,#201a0c)">
+            <span class="work-letter">E</span>
+          </div>
+          <div class="work-overlay">
+            <span class="work-cat">Editorial</span>
+            <h3 class="work-title">Perspektive — Jahresmagazin Kunsthaus</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROCESS ════════════════════════════════════════ -->
+  <section id="process" class="process">
+    <div class="container">
+      <div class="process-grid">
+
+        <div>
+          <p class="section-label">Prozess</p>
+          <h2 class="section-heading">Wie wir<br /><em>arbeiten</em></h2>
+
+          <div class="process-visual">
+            <div class="pring-outer"></div>
+            <div class="pring-spin"></div>
+            <div class="pring-center">
+              <div class="pring-num">05</div>
+              <div class="pring-label">Schritte</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <div>
+              <h3 class="step-title">Briefing &amp; Analyse</h3>
+              <p class="step-text">Wir hören zu, stellen die richtigen Fragen und verstehen Ihr Ziel, Ihre Zielgruppe und Ihren Kontext vollständig.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <div>
+              <h3 class="step-title">Konzept &amp; Strategie</h3>
+              <p class="step-text">Aus Ihrer Vision entwickeln wir ein klares Konzept — mit Moodboards, Typografieauswahl und Farbkonzept.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <div>
+              <h3 class="step-title">Design &amp; Gestaltung</h3>
+              <p class="step-text">Unsere Designer setzen das Konzept um — druckfertig, pixelgenau und bis ins letzte Detail verfeinert.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">04</span>
+            <div>
+              <h3 class="step-title">Freigabe &amp; Produktion</h3>
+              <p class="step-text">Nach Ihrer Freigabe gehen wir in die Produktion — mit Qualitätssicherung auf jedem Schritt.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">05</span>
+            <div>
+              <h3 class="step-title">Auslieferung &amp; Betreuung</h3>
+              <p class="step-text">Termingerechte Lieferung. Und auch danach sind wir für Sie da — für Anpassungen, Nachdrucke und neue Ideen.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══════════════════════════════════════════ -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <div class="about-big-b" aria-hidden="true">B</div>
+            <div class="about-img-overlay"></div>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-year">2008</span>
+            <span class="about-badge-label">Gegründet</span>
+          </div>
+          <div class="about-border-deco"></div>
+        </div>
+
+        <div>
+          <p class="section-label">Über uns</p>
+          <h2 class="section-heading" style="margin-bottom:2rem">Mehr als eine<br /><em>Agentur</em></h2>
+
+          <p class="about-p">
+            <strong>Bunner wurde 2008 von Thomas und Lena Brunner gegründet</strong> — mit der Überzeugung, dass gutes Design nicht nur schön aussieht, sondern Botschaften trägt, Vertrauen schafft und Marken unvergesslich macht.
+          </p>
+          <p class="about-p">
+            Was als kleines Druckstudio in München begann, ist heute eine vollintegrierte Agentur für Druck, Design und Verlag mit einem Team aus 24 Spezialisten.
+          </p>
+
+          <div class="about-values">
+            <div class="value-card">
+              <h4 class="value-title">Qualität</h4>
+              <p class="value-text">Kompromisslose Standards bei jedem Auftrag — unabhängig von Größe oder Budget.</p>
+            </div>
+            <div class="value-card">
+              <h4 class="value-title">Partnerschaft</h4>
+              <p class="value-text">Wir denken mit. Langfristige Beziehungen statt einmaliger Transaktionen.</p>
+            </div>
+            <div class="value-card">
+              <h4 class="value-title">Handwerk</h4>
+              <p class="value-text">Tradition trifft Technologie. Druck ist für uns ein Handwerk mit Geschichte.</p>
+            </div>
+            <div class="value-card">
+              <h4 class="value-title">Innovation</h4>
+              <p class="value-text">Neue Technologien und Verfahren eingesetzt, wo sie wirklich einen Unterschied machen.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ═══════════════════════════════════ -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <p class="section-label">Kundenstimmen</p>
+      <h2 class="section-heading">Was unsere <em>Kunden sagen</em></h2>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial">
+          <span class="testimonial-quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="testimonial-text">Bunner hat unsere Unternehmensidentität komplett neu gedacht. Das Ergebnis übertrifft alles, was wir uns vorgestellt hatten — professionell, eigenständig und absolut zeitlos.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MK</div>
+            <div>
+              <div class="testimonial-name">Markus Kellner</div>
+              <div class="testimonial-role">CEO · Kellner Immobilien GmbH</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <span class="testimonial-quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="testimonial-text">Der Bildband ist einfach wunderschön geworden. Vom Layout bis zum Druck — jede Seite ein Genuss. Wir bekommen bis heute Komplimente von unseren Lesern.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div>
+              <div class="testimonial-name">Sabine Reimer</div>
+              <div class="testimonial-role">Leiterin · Kunsthaus Schwabing</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <span class="testimonial-quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="testimonial-text">Schnell, verlässlich und immer einen Schritt voraus. Bunner versteht unsere Branche und liefert — auch unter Zeitdruck — auf höchstem Niveau.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">FW</div>
+            <div>
+              <div class="testimonial-name">Florian Wick</div>
+              <div class="testimonial-role">Marketingleiter · AutoGroup Bayern</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ════════════════════════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div>
+          <p class="section-label">Kontakt</p>
+          <h2 class="section-heading" style="margin-bottom:2rem">Lassen Sie uns<br /><em>sprechen</em></h2>
+          <p class="contact-desc">Haben Sie eine Idee, ein Projekt oder einfach eine Frage? Wir sind gespannt auf Ihr Vorhaben und melden uns innerhalb von 24 Stunden.</p>
+
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Adresse</div>
+                <div class="contact-info-val">Maximilianstraße 42, 80539 München</div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.45 2 2 0 0 1 3.57 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.81a16 16 0 0 0 6.29 6.29l1.93-1.93a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22.75 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Telefon</div>
+                <div class="contact-info-val">+49 (0)89 12 34 56 78</div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-label">E-Mail</div>
+                <div class="contact-info-val">hallo@bunner-agentur.de</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div>
+          <div class="contact-success" id="contactSuccess">
+            <div class="contact-success-check">✓</div>
+            <h3 class="contact-success-title">Anfrage erhalten</h3>
+            <p class="contact-success-text">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname" class="form-label">Vorname <span aria-label="Pflichtfeld">*</span></label>
+                <input id="fname" name="fname" type="text" placeholder="Thomas" required autocomplete="given-name" class="form-input" />
+              </div>
+              <div class="form-group">
+                <label for="lname" class="form-label">Nachname <span aria-label="Pflichtfeld">*</span></label>
+                <input id="lname" name="lname" type="text" placeholder="Müller" required autocomplete="family-name" class="form-input" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">E-Mail <span aria-label="Pflichtfeld">*</span></label>
+              <input id="email" name="email" type="email" placeholder="thomas@firma.de" required autocomplete="email" class="form-input" />
+            </div>
+
+            <div class="form-group">
+              <label for="service" class="form-label">Gewünschte Leistung</label>
+              <select id="service" name="service" class="form-select">
+                <option value="" disabled selected>Bitte wählen …</option>
+                <option value="druck">Druckproduktion</option>
+                <option value="design">Grafikdesign &amp; Branding</option>
+                <option value="verlag">Verlagsservice</option>
+                <option value="kombi">Kombination mehrerer Leistungen</option>
+                <option value="other">Sonstiges</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Ihre Nachricht <span aria-label="Pflichtfeld">*</span></label>
+              <textarea id="message" name="message" required rows="5" placeholder="Erzählen Sie uns von Ihrem Projekt …" class="form-textarea"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary contact-submit">Anfrage absenden</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ══ FOOTER ════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-brand-logo">BUNNER<span>.</span></div>
+        <p class="footer-brand-desc">Druck · Design · Verlag — Meisterwerke auf Papier und Pixel seit 2008.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="footer-social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="footer-social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Leistungen</div>
+        <ul class="footer-links">
+          <li><a href="#services">Druckproduktion</a></li>
+          <li><a href="#services">Grafikdesign</a></li>
+          <li><a href="#services">Verlagsservice</a></li>
+          <li><a href="#services">Veredelungen</a></li>
+          <li><a href="#services">Großformat</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Agentur</div>
+        <ul class="footer-links">
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#process">Prozess</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#testimonials">Referenzen</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Bunner GmbH · Alle Rechte vorbehalten</span>
+      <nav class="footer-legal" aria-label="Rechtliche Links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const toggle = document.getElementById('navToggle');
+  const links  = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => {
+    const open = toggle.classList.toggle('open');
+    links.classList.toggle('open', open);
+    toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+  });
+
+  // Portfolio filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const workItems  = document.querySelectorAll('.work-item');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      workItems.forEach(item => {
+        item.style.display = (f === 'Alle' || item.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+
+  // Contact form
+  const form    = document.getElementById('contactForm');
+  const success = document.getElementById('contactSuccess');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const btn = form.querySelector('[type=submit]');
+    btn.disabled = true;
+    btn.textContent = 'Wird gesendet …';
+    setTimeout(() => {
+      form.style.display = 'none';
+      success.classList.add('show');
+    }, 1200);
+  });
+</script>
+</body>
+</html>
